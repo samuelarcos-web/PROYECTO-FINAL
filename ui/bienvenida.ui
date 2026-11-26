@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VentanaBienvenida</class>
+ <widget class="QMainWindow" name="VentanaBienvenida">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>700</width><height>450</height></rect></property>
+  <property name="windowTitle"><string>BioApp - Bienvenida</string></property>
+  <property name="styleSheet"><string notr="true">
+QLabel#lbl_titulo { font-size: 24pt; font-weight: bold; }
+QLabel#lbl_titulo_login { font-size: 18pt; font-weight: bold; }
+QLabel#lbl_mensaje_bienvenida { font-size: 12pt; }
+QLabel#lbl_error { color: #C0392B; }
+QPushButton#btn_iniciar, QPushButton#btn_ingresar { background-color: #2A9D8F; color: white; padding: 6px 20px; border: none; }
+QPushButton#btn_iniciar:hover, QPushButton#btn_ingresar:hover { background-color: #21867A; }
+</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layout_central"><property name="spacing"><number>20</number></property><property name="leftMargin"><number>30</number></property><property name="topMargin"><number>30</number></property><property name="rightMargin"><number>30</number></property><property name="bottomMargin"><number>30</number></property><item><spacer name="sp_b1"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item><item><widget class="QLabel" name="lbl_titulo"><property name="text"><string>BioApp</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item><item><widget class="QLabel" name="lbl_mensaje_bienvenida"><property name="text"><string>Aplicativo para el análisis de imágenes y señales biomédicas</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="wordWrap"><bool>true</bool></property></widget></item><item alignment="Qt::AlignHCenter"><widget class="QPushButton" name="btn_iniciar"><property name="text"><string>Iniciar</string></property><property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property></widget></item><item><spacer name="sp_b2"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item></layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
